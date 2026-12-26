@@ -1,0 +1,2 @@
+node.txt
+Dummy file from template.

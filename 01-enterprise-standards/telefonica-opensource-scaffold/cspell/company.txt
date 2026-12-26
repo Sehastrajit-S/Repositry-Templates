@@ -1,0 +1,2 @@
+company.txt
+Dummy file from template.

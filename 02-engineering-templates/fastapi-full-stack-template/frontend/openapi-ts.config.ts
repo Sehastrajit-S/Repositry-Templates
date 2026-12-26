@@ -1,0 +1,1 @@
+// openapi-ts.config.ts
